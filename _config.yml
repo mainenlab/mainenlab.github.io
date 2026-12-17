@@ -1,0 +1,7 @@
+# Keep internal tools and drafts off the public site.
+exclude:
+  - personnel
+  - projects-editor
+  - research
+  - scripts
+  - "*.py"
