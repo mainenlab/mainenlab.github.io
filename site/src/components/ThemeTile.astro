@@ -1,0 +1,15 @@
+---
+import type { Theme } from '../data/themes';
+interface Props { theme: Theme }
+const { theme: t } = Astro.props;
+---
+<a class="tile" href={`/research/${t.slug}/`}>
+  <div class="pic">
+    {t.photo
+      ? <img src={t.photo.src} alt={t.photo.alt} loading="lazy">
+      : <div class={`plain absolute inset-0 ${t.studies === 'Mice' ? '' : 'people'}`}><span class="big">{t.short}</span></div>}
+    <span class="tag">{t.studies}</span>
+  </div>
+  <h3>{t.title}</h3>
+  {t.photo && <p>{t.short}</p>}
+</a>

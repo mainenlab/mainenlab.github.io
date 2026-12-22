@@ -1,0 +1,37 @@
+---
+import '../styles/global.css';
+interface Props { title: string; description?: string; dark?: boolean }
+const { title, description = 'The Mainen Lab at the Champalimaud Foundation studies hidden states of mind, in mice and in people.', dark = false } = Astro.props;
+const nav = [['Research', '/#research'], ['People', '/people/'], ['Papers', '/papers/'], ['Latent States', 'https://latentstates.org']];
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content={description}>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap">
+</head>
+<body>
+<header class={dark ? 'absolute inset-x-0 top-0 z-10 text-white' : 'border-b border-[var(--rule)]'}>
+  <nav class="wrap flex flex-wrap items-center justify-between gap-4 py-5" aria-label="Main">
+    <a href="/" class="flex flex-col leading-tight">
+      <span style="font-family:var(--serif);font-size:24px;font-weight:600">Mainen Lab</span>
+      <span class="text-[13px] opacity-80">Champalimaud Foundation, Lisbon</span>
+    </a>
+    <div class="flex flex-wrap gap-6 text-[15px] font-medium">
+      {nav.map(([l, h]) => <a href={h}>{l}{h.startsWith('http') ? ' ↗' : ''}</a>)}
+    </div>
+  </nav>
+</header>
+<slot />
+<footer class="border-t border-[var(--rule)]">
+  <div class="wrap flex flex-wrap justify-between gap-4 py-8 text-sm text-[var(--muted)]">
+    <span>Mainen Lab · Champalimaud Centre for the Unknown · Av. Brasília, Lisbon</span>
+    <span><a href="/people/">Join us</a> · <a href="https://latentstates.org">latentstates.org</a></span>
+  </div>
+</footer>
+</body>
+</html>

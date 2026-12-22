@@ -1,0 +1,79 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ThemeTile from '../components/ThemeTile.astro';
+import { themes } from '../data/themes';
+import papers from '../data/papers.json';
+const mice = themes.filter((t) => t.studies === 'Mice');
+const people = themes.filter((t) => t.studies !== 'Mice');
+const experiments = [
+  ['Seeing', 'Eye tracking', '/photos/seeing-portrait.jpg', 'A participant wearing eye-tracking glasses by a lake'],
+  ['Hearing', 'Sounds that aren\u2019t there', '/photos/hearing-vr.jpg', 'A participant in a headset and headphones'],
+  ['Tasting', 'Flavour and colour', '/photos/tasting-pair.jpg', 'Two people in the tasting booth'],
+  ['Sharing', 'Interviews about lived experience', '/photos/sharing-group.jpg', 'A small group talking outdoors'],
+];
+---
+<Layout title="Mainen Lab" dark>
+  <section class="relative flex min-h-[88vh] items-end text-white">
+    <img src="/photos/camp-gate.jpg" alt="The entrance to the Latent States camp at night, lit in blue" class="absolute inset-0 h-full w-full object-cover">
+    <div class="absolute inset-0" style="background:linear-gradient(180deg,rgba(10,12,16,.55) 0%,rgba(10,12,16,.1) 35%,rgba(10,12,16,.75) 100%)"></div>
+    <div class="wrap relative w-full pb-16 pt-40">
+      <h1 class="max-w-[16ch] text-[clamp(40px,6vw,76px)]">How do hidden states arise in the brain and show in behaviour?</h1>
+      <p class="lead mt-6 text-[#e8e6df]">Beliefs, strategies and moods guide what we do but can't be seen directly. We have spent two decades finding them in the mouse brain. Now we are taking the same questions to people, where what someone experiences is part of the evidence. <span class="draft">Draft wording</span></p>
+    </div>
+  </section>
+
+  <section id="research" class="band">
+    <div class="wrap">
+      <h2 class="text-[clamp(32px,4vw,46px)]">In the brain</h2>
+      <p class="lead mt-4 text-[var(--muted)]">Recording and manipulating neurons in mice performing foraging and decision tasks, we look for the hidden variables that guide behaviour and the neuromodulators that update them.</p>
+      <div class="grid mt-10">{mice.map((t) => <ThemeTile theme={t} />)}</div>
+    </div>
+  </section>
+
+  <section class="band pt-0">
+    <div class="wrap">
+      <h2 class="text-[clamp(32px,4vw,46px)]">In people</h2>
+      <p class="lead mt-4 text-[var(--muted)]">Much of what matters in human experience has been left to anthropology and the humanities, because it is hard to measure. We think it can be studied scientifically without being reduced to a score. We work where experience happens, with anthropologists and philosophers in the lab, and treat what people tell us as evidence. <span class="draft">Draft wording</span></p>
+      <div class="grid mt-10">{people.map((t) => <ThemeTile theme={t} />)}</div>
+    </div>
+  </section>
+
+  <section class="bg-[var(--night)] text-[#f4f3ee]">
+    <div class="wrap band">
+      <div class="flex flex-wrap items-end justify-between gap-6">
+        <div class="max-w-[640px]">
+          <p class="eyebrow !text-[#e07a3f]">Project</p>
+          <h2 class="mt-2 text-[clamp(34px,4.5vw,54px)]">Latent States @ Waking Life</h2>
+          <p class="lead mt-4 text-[#cfcdc6]">Every summer the human lab runs experiments at the Waking Life festival in the Alentejo, in booths built among the grass by a lake.</p>
+        </div>
+        <a href="https://latentstates.org" class="rounded-full bg-[#f4f3ee] px-6 py-3 font-semibold text-[var(--ink)]">Visit latentstates.org ↗</a>
+      </div>
+      <div class="grid mt-10" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))">
+        {experiments.map(([t, d, src, alt]) => (
+          <figure class="m-0 flex flex-col gap-3">
+            <img src={src} alt={alt} loading="lazy" class="aspect-[4/5] w-full rounded-md object-cover">
+            <figcaption><span style="font-family:var(--serif);font-size:24px">{t}</span><br><span class="text-[15px] text-[#b9b7ae]">{d}</span></figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap flex flex-wrap gap-12">
+      <div class="flex-[2_1_520px]">
+        <div class="flex items-baseline justify-between"><h2 class="text-[34px]">Recent papers</h2><a href="/papers/" class="font-medium text-[var(--mouse)]">All papers →</a></div>
+        <div class="mt-4">
+          {papers.slice(0, 4).map((p) => (
+            <a class="paper-row" href={`https://doi.org/${p.doi}`}><span class="y">{p.year}</span><span><span class="t">{p.title}</span><br><span class="m">{p.authors} · <i>{p.venue}</i></span></span></a>
+          ))}
+        </div>
+      </div>
+      <div class="flex flex-[1_1_300px] flex-col gap-4">
+        <h2 class="text-[34px]">Join us</h2>
+        <p class="m-0 text-[var(--muted)]">We take students and postdocs from neuroscience, psychology, anthropology, philosophy and computation. The lab is part of the Champalimaud Neuroscience Programme in Lisbon.</p>
+        <a href="/people/" class="font-medium text-[var(--human)]">Meet the lab →</a>
+      </div>
+    </div>
+  </section>
+</Layout>

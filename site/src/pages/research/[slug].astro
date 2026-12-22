@@ -1,0 +1,45 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import ThemeTile from '../../components/ThemeTile.astro';
+import { themes, bySlug } from '../../data/themes';
+import papers from '../../data/papers.json';
+export function getStaticPaths() { return themes.map((t) => ({ params: { slug: t.slug } })); }
+const t = bySlug[Astro.params.slug!];
+const own = papers.filter((p) => p.themes.includes(t.slug));
+const lists = [['Lab members', t.members], ['Collaborators', t.collaborators], ['Alumni', t.alumni]] as const;
+---
+<Layout title={`${t.title} · Mainen Lab`} description={t.short} dark>
+  <section class="relative flex min-h-[62vh] items-end text-white" style={t.photo ? '' : t.studies === 'Mice' ? 'background:linear-gradient(150deg,#0c1a2a,#2b5c8a)' : 'background:linear-gradient(150deg,#3a1a0c,#b5541c)'}>
+    {t.photo && <img src={t.photo.src} alt={t.photo.alt} class="absolute inset-0 h-full w-full object-cover">}
+    {t.photo && <div class="absolute inset-0" style="background:linear-gradient(180deg,rgba(10,12,16,.5),rgba(10,12,16,.1) 40%,rgba(10,12,16,.75))"></div>}
+    <div class="wrap relative w-full pb-14 pt-36">
+      <p class="eyebrow !text-white/80"><a href="/#research">Research</a> · {t.studies} · since {t.since}</p>
+      <h1 class="mt-3 text-[clamp(40px,6vw,72px)]">{t.title}</h1>
+      <p class="lead mt-4 text-[#e8e6df]">{t.short}</p>
+    </div>
+  </section>
+  <main class="wrap band flex flex-wrap items-start gap-14">
+    <div class="flex flex-[999_1_560px] flex-col gap-12">
+      <div class="flex flex-col gap-4 text-[18px] leading-[1.7]">
+        {t.draft && <span class="draft self-start">Draft wording</span>}
+        {t.body.map((p) => <p class="m-0">{p}</p>)}
+      </div>
+      <div>
+        <h2 class="text-[32px]">Papers</h2>
+        <div class="mt-3">
+          {own.length ? own.map((p) => (
+            <a class="paper-row" href={`https://doi.org/${p.doi}`}><span class="y">{p.year}</span><span><span class="t">{p.title}</span><br><span class="m">{p.authors} · <i>{p.venue}</i>{p.kind === 'Preprint' ? ' · preprint' : ''}</span></span></a>
+          )) : <p class="text-[var(--muted)]">Papers from this work are in preparation.</p>}
+        </div>
+      </div>
+    </div>
+    <aside class="flex flex-[1_1_300px] flex-col gap-7 text-[15px]">
+      {lists.filter(([, l]) => l.length).map(([h, l]) => (
+        <div><h2 class="!font-[var(--sans)] text-sm font-semibold text-[var(--muted)]" style="font-family:var(--sans)">{h}</h2><ul class="mt-2 list-none p-0">{l.map((n) => <li>{n}</li>)}</ul></div>
+      ))}
+    </aside>
+  </main>
+  <section class="band border-t border-[var(--rule)]">
+    <div class="wrap"><h2 class="text-[32px]">Related work</h2><div class="grid mt-8">{t.related.map((s) => <ThemeTile theme={bySlug[s]} />)}</div></div>
+  </section>
+</Layout>
