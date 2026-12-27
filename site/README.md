@@ -19,8 +19,7 @@ npm run build   # static site in dist/
   DOIs come from the CV (`zmainen/personal`, `professional/cv/data/publications.yaml`).
 - `src/data/people.ts`: members (from the record in `professional/record/people`),
   collaborators and alumni, kept as three separate lists.
-- `public/photos/`: Latent States camp photos (from `haak-world/haak-web/latentstates`),
-  resized to 1800 px. No animal photos on this site.
+- Photos: none for now. Camp photos showing people were removed at Zach's request; a no-people selection will replace them.
 
 ## Before it goes live
 

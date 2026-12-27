@@ -14,8 +14,7 @@ const experiments = [
 ---
 <Layout title="Mainen Lab" dark>
   <section class="relative flex min-h-[88vh] items-end text-white">
-    <img src="/photos/camp-gate.jpg" alt="The entrance to the Latent States camp at night, lit in blue" class="absolute inset-0 h-full w-full object-cover">
-    <div class="absolute inset-0" style="background:linear-gradient(180deg,rgba(10,12,16,.55) 0%,rgba(10,12,16,.1) 35%,rgba(10,12,16,.75) 100%)"></div>
+    <div class="absolute inset-0" style="background:linear-gradient(160deg,#0f1216 0%,#1c2a3a 55%,#5a2f18 100%)"></div>
     <div class="wrap relative w-full pb-16 pt-40">
       <h1 class="max-w-[16ch] text-[clamp(40px,6vw,76px)]">How do hidden states arise in the brain and show in behaviour?</h1>
       <p class="lead mt-6 text-[#e8e6df]">Beliefs, strategies and moods guide what we do but can't be seen directly. We have spent two decades finding them in the mouse brain. Now we are taking the same questions to people, where what someone experiences is part of the evidence. <span class="draft">Draft wording</span></p>
@@ -51,7 +50,7 @@ const experiments = [
       <div class="grid mt-10" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))">
         {experiments.map(([t, d, src, alt]) => (
           <figure class="m-0 flex flex-col gap-3">
-            <img src={src} alt={alt} loading="lazy" class="aspect-[4/5] w-full rounded-md object-cover">
+            <div class="aspect-[4/3] w-full rounded-md" style="background:linear-gradient(150deg,#3a1a0c,#b5541c)"></div>
             <figcaption><span style="font-family:var(--serif);font-size:24px">{t}</span><br><span class="text-[15px] text-[#b9b7ae]">{d}</span></figcaption>
           </figure>
         ))}

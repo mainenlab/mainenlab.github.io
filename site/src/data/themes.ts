@@ -73,7 +73,6 @@ export const themes: Theme[] = [
       'Hidden decision variables are not only inside the brain. A mouse\u2019s facial movements carry the same foraging variables that we find in its cortex, and the pupil tracks serotonin activity.',
       'We use the same idea with people: eye movements and facial expression, recorded during tasks and in the wild, as a readout of what someone is thinking and feeling.',
     ],
-    photo: { src: '/photos/seeing-glasses.jpg', alt: 'A participant wearing eye-tracking glasses' },
     members: ['Maria Vilela', 'Scott Rennie'],
     collaborators: ['Alfonso Renart, Champalimaud', 'Davide Reato and Raphael Steinfeld, Champalimaud'],
     alumni: ['Fanny Cazettes', 'Elisabete Augusto'],
@@ -88,7 +87,6 @@ export const themes: Theme[] = [
     body: [
       'Psychedelics act on serotonin receptors and change perception, imagery and the sense of self. We study their effects on brain activity in mice and, in people, on perception, tasting and imagery.',
     ],
-    photo: { src: '/photos/submersion.jpg', alt: 'A person moving inside a projected immersive installation' },
     members: ['Davide Crombie', 'Zuzanna Dedyk'],
     collaborators: [],
     alumni: [],
@@ -105,7 +103,6 @@ export const themes: Theme[] = [
       'Much of what matters about the mind is only available from the inside. Cognitive science relies on first-person reports far more than it admits, and rarely treats them with the same care as other measurements.',
       'We develop ways to collect and analyse descriptions of experience, from structured interviews to language models, so that questions usually left to anthropology or qualitative research can be studied with the same rigour as behaviour.',
     ],
-    photo: { src: '/photos/sharing-talk.jpg', alt: 'Two people in conversation, seated outdoors' },
     members: ['Razvan Sandru', 'Giorgio Gristina', 'Luke Griles'],
     collaborators: [],
     alumni: ['Jo\u00e3o Rigato'],
@@ -121,7 +118,6 @@ export const themes: Theme[] = [
     body: [
       'Laboratory tasks strip away most of what makes experience rich. We take careful measurement out into the world: eye tracking in museums, and experiments on seeing, hearing, tasting and sharing at the Waking Life festival.',
     ],
-    photo: { src: '/photos/booths-landscape.jpg', alt: 'Wooden experiment booths in tall grass at the festival' },
     members: ['Scott Rennie', 'Lydia Fettweis Neto', 'Zuzanna Dedyk', 'Magdalena Paluchowska'],
     collaborators: ['Kyo Iigaya and Pradyumna Sepulveda, Columbia', 'Torben Ott'],
     alumni: [],
