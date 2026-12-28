@@ -1,0 +1,169 @@
+[
+ {
+  "year": 2026,
+  "title": "Comparing immersive mindfulness and nature interventions for managing preoperative distress in breast cancer patients: a randomized controlled trial",
+  "authors": "Pinto D, Andrès-Luna R, Sandru AR, … Mainen ZF, Cardoso MJ, Rennie S",
+  "venue": "medRxiv",
+  "kind": "Preprint",
+  "themes": [
+   "clinical"
+  ],
+  "doi": "10.64898/2026.09.03.26362134"
+ },
+ {
+  "year": 2026,
+  "title": "Serotonin induces DOWN states across the anesthetized mouse forebrain",
+  "authors": "Großmann R, Mejias JF, International Brain Laboratory, Mainen ZF, Meijer GT",
+  "venue": "bioRxiv",
+  "kind": "Preprint",
+  "themes": [
+   "serotonin"
+  ],
+  "doi": "10.64898/2026.07.14.738517"
+ },
+ {
+  "year": 2026,
+  "title": "The legible body and the language of cognition",
+  "authors": "Mainen ZF",
+  "venue": "Curr Opin Neurobiol",
+  "kind": "Review",
+  "themes": [
+   "embodiment"
+  ],
+  "doi": "10.1016/j.conb.2026.103282"
+ },
+ {
+  "year": 2026,
+  "title": "The Library Theorem: how external organization governs agentic reasoning capacity",
+  "authors": "Mainen ZF",
+  "venue": "arXiv",
+  "kind": "Preprint",
+  "themes": [
+   "foraging"
+  ],
+  "doi": "10.48550/arXiv.2603.21272"
+ },
+ {
+  "year": 2026,
+  "title": "Age-related changes in behavioural and neural variability in a decision-making task",
+  "authors": "Zang F, Khanal A, Förster S, International Brain Laboratory, … Mainen ZF, … Urai AE",
+  "venue": "Nat Commun",
+  "kind": "Article",
+  "themes": [
+   "individuality"
+  ],
+  "doi": "10.1038/s41467-026-74227-1"
+ },
+ {
+  "year": 2025,
+  "title": "Facial expressions in mice reveal latent cognitive variables and their neural correlates",
+  "authors": "Cazettes F, Reato D, Augusto E, Steinfeld R, Renart A, Mainen ZF",
+  "venue": "Nat Neurosci",
+  "kind": "Article",
+  "themes": [
+   "embodiment",
+   "foraging"
+  ],
+  "doi": "10.1038/s41593-025-02071-5"
+ },
+ {
+  "year": 2025,
+  "title": "Serotonin drives choice-independent reconfiguration of distributed neural activity",
+  "authors": "Meijer GT, Catarino JA, Freitas-Silva L, Laranjeira IC, International Brain Laboratory, Mainen ZF",
+  "venue": "bioRxiv",
+  "kind": "Preprint",
+  "themes": [
+   "serotonin"
+  ],
+  "doi": "10.1101/2025.08.01.668048"
+ },
+ {
+  "year": 2025,
+  "title": "Brain-wide representations of prior information in mouse decision-making",
+  "authors": "Findling C, Hubert F, International Brain Laboratory, … Mainen ZF, …",
+  "venue": "Nature",
+  "kind": "Article",
+  "themes": [
+   "foraging"
+  ],
+  "doi": "10.1038/s41586-025-09226-1"
+ },
+ {
+  "year": 2025,
+  "title": "A brain-wide map of neural activity during complex behaviour",
+  "authors": "International Brain Laboratory, … Mainen ZF, …",
+  "venue": "Nature",
+  "kind": "Article",
+  "themes": [
+   "individuality"
+  ],
+  "doi": "10.1038/s41586-025-09235-0"
+ },
+ {
+  "year": 2024,
+  "title": "Maturation of cortical input to dorsal raphe nucleus increases behavioral persistence in mice",
+  "authors": "Gutierrez-Castellanos N, Sarra D, Godinho BS, Mainen ZF",
+  "venue": "eLife",
+  "kind": "Article",
+  "themes": [
+   "serotonin"
+  ],
+  "doi": "10.7554/eLife.93485"
+ },
+ {
+  "year": 2023,
+  "title": "A reservoir of foraging decision variables in the mouse brain",
+  "authors": "Cazettes F, Mazzucato L, Murakami M, Morais JP, Augusto E, Renart A, Mainen ZF",
+  "venue": "Nat Neurosci",
+  "kind": "Article",
+  "themes": [
+   "foraging"
+  ],
+  "doi": "10.1038/s41593-023-01305-8"
+ },
+ {
+  "year": 2023,
+  "title": "Serotonin",
+  "authors": "Ligneul R, Mainen ZF",
+  "venue": "Curr Biol",
+  "kind": "Review",
+  "themes": [
+   "serotonin"
+  ],
+  "doi": "10.1016/j.cub.2023.09.068"
+ },
+ {
+  "year": 2021,
+  "title": "Phasic activation of dorsal raphe serotonergic neurons increases pupil size",
+  "authors": "Cazettes F, Reato D, Morais JP, Renart A, Mainen ZF",
+  "venue": "Curr Biol",
+  "kind": "Article",
+  "themes": [
+   "serotonin",
+   "embodiment"
+  ],
+  "doi": "10.1016/j.cub.2020.09.090"
+ },
+ {
+  "year": 2020,
+  "title": "Inference-based decisions in a hidden state foraging task: differential contributions of prefrontal areas",
+  "authors": "Vertechi P, Lottem E, Sarra D, Godinho B, Treves I, Quendera T, Oude Lohuis MN, Mainen ZF",
+  "venue": "Neuron",
+  "kind": "Article",
+  "themes": [
+   "foraging"
+  ],
+  "doi": "10.1016/j.neuron.2020.01.017"
+ },
+ {
+  "year": 2019,
+  "title": "The overlooked ubiquity of first-person experience in the cognitive sciences",
+  "authors": "Rigato J, Rennie SM, Mainen ZF",
+  "venue": "Synthese",
+  "kind": "Article",
+  "themes": [
+   "first-person"
+  ],
+  "doi": "10.1007/s11229-019-02136-6"
+ }
+]

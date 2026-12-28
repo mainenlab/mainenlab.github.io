@@ -5,3 +5,4 @@ exclude:
   - research
   - scripts
   - "*.py"
+  - site

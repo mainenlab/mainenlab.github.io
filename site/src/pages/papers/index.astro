@@ -1,0 +1,33 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import papers from '../../data/papers.json';
+import { themes, bySlug } from '../../data/themes';
+const used = themes.filter((t) => papers.some((p) => p.themes.includes(t.slug)));
+---
+<Layout title="Papers · Mainen Lab">
+  <main class="wrap band">
+    <h1 class="text-[clamp(40px,5vw,60px)]">Papers</h1>
+    <p class="lead mt-4 text-[var(--muted)]">Published papers and preprints, newest first.</p>
+    <div class="mt-8 flex flex-wrap gap-2" role="group" aria-label="Filter by theme">
+      <button class="pill" aria-pressed="true" data-f="">All</button>
+      {used.map((t) => <button class="pill" aria-pressed="false" data-f={t.slug}>{t.title}</button>)}
+    </div>
+    <div class="mt-6" id="list">
+      {papers.map((p) => (
+        <div class="paper-row" data-t={p.themes.join(' ')}>
+          <span class="y">{p.year}</span>
+          <span><a class="t" href={`https://doi.org/${p.doi}`}>{p.title}</a><br><span class="m">{p.authors} · <i>{p.venue}</i> · {p.kind} · {p.themes.map((s, i) => <>{i ? ', ' : ''}<a class="text-[var(--mouse)]" href={`/research/${s}/`}>{bySlug[s].title}</a></>)}</span></span>
+        </div>
+      ))}
+    </div>
+  </main>
+  <script>
+    const pills = document.querySelectorAll<HTMLButtonElement>('.pill');
+    pills.forEach((b) => b.addEventListener('click', () => {
+      pills.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      document.querySelectorAll<HTMLElement>('#list .paper-row').forEach((r) => {
+        r.hidden = !!b.dataset.f && !r.dataset.t!.split(' ').includes(b.dataset.f);
+      });
+    }));
+  </script>
+</Layout>
